@@ -1,6 +1,6 @@
-# Machine-Learning-Logistics_Regression
+# Machine Learning-Logistics_Regression
 
-# Sonar Rock vs Mine Prediction Using Logistic Regression
+## Sonar Rock vs Mine Prediction Using Logistic Regression
 
 ## About the Project
 
